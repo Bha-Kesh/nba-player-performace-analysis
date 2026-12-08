@@ -1,6 +1,3 @@
-# nba-player-performace-analysis
-An exploratory data analysis of NBA player performance, scoring efficiency, and positional trends using Python, SQL, Pandas, and Matplotlib.
-
 # NBA Player Performance Analysis | 2025–26 Season
 
 ## Project Overview
